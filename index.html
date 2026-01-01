@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nitish Kumar - AI Automation Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">NK</div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          I'm Nitish Kumar. I Build <span>AI-Powered</span> Business Systems
+        </h1>
+        <p class="hero-subtitle">
+          I replace manual operations with intelligent automation. I design AI
+          agents, voice systems, and workflow orchestration that scale your
+          business and eliminate repetitive work.
+        </p>
+        <div class="hero-cta">
+          <a href="#case-studies" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-primary">Let's Talk</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">Core Capabilities</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🤖</div>
+            <h3>AI Workflow Orchestration</h3>
+            <p>
+              Design and deploy intelligent workflows that connect your business
+              systems and automate complex decision-making processes.
+            </p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>AI Agents for Business Tasks</h3>
+            <p>
+              Build autonomous agents that handle customer interactions, data
+              processing, and business logic without human intervention.
+            </p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">📞</div>
+            <h3>Voice AI & Call Automation</h3>
+            <p>
+              Implement AI-powered call systems for customer support, lead
+              qualification, and appointment scheduling with natural
+              conversations.
+            </p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">📅</div>
+            <h3>Scheduling & Booking Automation</h3>
+            <p>
+              Automate calendar management, appointment booking, and meeting
+              coordination with smart availability handling.
+            </p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">📊</div>
+            <h3>Lead Intake & CRM Automation</h3>
+            <p>
+              Centralize leads from multiple channels, qualify prospects
+              automatically, and sync data to your CRM in real-time.
+            </p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🔗</div>
+            <h3>API Integration & Webhooks</h3>
+            <p>
+              Connect your entire tech stack with robust API integrations and
+              webhook systems for seamless data flow.
+            </p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">✉️</div>
+            <h3>Email, Slack, WhatsApp Automation</h3>
+            <p>
+              Automate communications across all channels with intelligent
+              routing, templating, and contextual responses.
+            </p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🛡️</div>
+            <h3>Error Handling & Monitoring</h3>
+            <p>
+              Build resilient systems with comprehensive error handling,
+              logging, and real-time monitoring dashboards.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="case-studies">
+      <div class="container">
+        <h2 class="section-title">Case Studies</h2>
+        <div class="case-studies-grid">
+          <!-- Case Study 1: AI Receptionist -->
+          <article class="case-study">
+            <div class="case-study-header">
+              <h3>AI Receptionist System</h3>
+              <span class="case-study-badge">Voice AI for Order Support & Customer Experience</span>
+            </div>
+
+            <div class="case-study-section">
+              <h4>The Business Problem</h4>
+              <p>
+                A business receives frequent inbound calls from customers asking about existing orders, deliveries, and general service information.
+                Handling these calls manually is time-consuming, inconsistent, and does not scale during peak hours.
+              </p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>The Solution Built</h4>
+              <p>
+                A voice-based AI receptionist that answers inbound calls, interacts naturally with customers, and retrieves verified order information directly from the e-commerce backend. 
+                The system provides immediate, consistent, and verified communication to customers, reduces the load on human support staff, and is production-ready with safe failure behavior.
+              </p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Architecture</h4>
+              <ul class="architecture-list">
+                <li>Inbound Voice Handling (ElevenLabs Voice Agent)</li>
+                <li>Speech Processing (Real-time speech-to-text, Turn-based conversational control)</li>
+                <li>Order Lookup Backend (Secure webhook endpoint, Shopify Admin API integration, Server-side validation and filtering)</li>
+                <li>Decision Layer (JavaScript logic for verified-data-only responses, safe failure modes, and escalation rules)</li>
+                <li>Support Escalation (Automated support ticket creation, Email notification pipeline)</li>
+                <li>Response Control (Webhook-based response delivery, Silence enforcement when data is unavailable)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Case Study 2: Lead Intake & CRM Automation -->
+          <article class="case-study">
+            <div class="case-study-header">
+              <h3>Lead Intake & CRM Automation</h3>
+              <span class="case-study-badge">CRM Automation</span>
+            </div>
+
+            <div class="case-study-section">
+              <h4>The Business Problem</h4>
+              <p>
+                A B2B SaaS company had leads coming from 5+ sources (website
+                forms, LinkedIn, cold email, referral partners, webinars). Lead
+                data was scattered across tools, manual data entry was required,
+                follow-up was inconsistent, and the sales team wasted time on
+                unqualified prospects.
+              </p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>The Solution Built</h4>
+              <p>
+                Built a unified lead intake system that centralizes leads from
+                all sources, automatically enriches data with company info,
+                qualifies prospects based on custom scoring, routes to the right
+                sales rep based on territory/product, and logs all interactions
+                to Salesforce automatically.
+              </p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Architecture</h4>
+              <ul class="architecture-list">
+                <li>Multi-source lead capture (forms, APIs, webhooks)</li>
+                <li>Data normalization and deduplication</li>
+                <li>
+                  Third-party data enrichment (company, industry, revenue)
+                </li>
+                <li>Lead scoring engine (behavioral + firmographic)</li>
+                <li>Dynamic routing logic (round-robin, territory, product)</li>
+                <li>Salesforce CRM sync in real-time</li>
+                <li>Automated email outreach (first contact)</li>
+                <li>Lead status tracking and analytics</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Case Study 3: AI Operations Assistant -->
+          <article class="case-study">
+            <div class="case-study-header">
+              <h3>AI Operations Assistant</h3>
+              <span class="case-study-badge">AI Agent</span>
+            </div>
+
+            <div class="case-study-section">
+              <h4>The Business Problem</h4>
+              <p>
+                A growing agency had scattered workflows across multiple tools
+                and no clear operational process. Team members spent 2-3 hours
+                daily on repetitive tasks: drafting client emails, pulling data
+                from reports, updating project status, and coordinating
+                approvals between teams.
+              </p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>The Solution Built</h4>
+              <p>
+                Deployed an AI operations agent that understands business
+                context, drafts professional client communications, reads and
+                summarizes data from multiple sources, executes workflow steps
+                autonomously, and handles approvals and escalations with human
+                oversight.
+              </p>
+            </div>
+
+            <div class="case-study-section">
+              <h4>Architecture</h4>
+              <ul class="architecture-list">
+                <li>Slack bot interface for natural interaction</li>
+                <li>Context-aware AI agent (custom system prompts)</li>
+                <li>Email draft generation with tone matching</li>
+                <li>Data query engine (Sheets, databases, APIs)</li>
+                <li>Project management sync (Asana, Monday.com)</li>
+                <li>Multi-step workflow execution with approvals</li>
+                <li>Audit trail and conversation history</li>
+                <li>Team-wide analytics and usage insights</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Start Building</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <h3>📧 Email</h3>
+              <a href="mailto:nitish.ksharmaa@gmail.com" class="contact-link"
+                >nitish.ksharmaa@gmail.com</a
+              >
+            </div>
+            <div class="contact-item">
+              <h3>💻 GitHub</h3>
+              <a
+                href="https://github.com/Nitish-ku"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+                >github.com/Nitish-ku</a
+              >
+            </div>
+            <div class="contact-item">
+              <h3>⚡ Status</h3>
+              <p class="availability">
+                Available for full-time and contract projects
+              </p>
+            </div>
+          </div>
+          <div class="contact-message">
+            <p>
+              I work with founders and agencies to transform their operations.
+              Whether you need AI agents answering calls, leads flowing into
+              your CRM, or workflows running without human touch—let's build it
+              together.
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Nitish Kumar. Crafted with vanilla HTML, CSS &
+            JavaScript.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
